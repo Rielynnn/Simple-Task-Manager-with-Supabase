@@ -1,21 +1,21 @@
-# 📚 Task Manager App (React + Supabase)
+# Task Manager App (React + Supabase)
 
 A simple CRUD task manager built with **React (Vite)** and **Supabase**.
 Supports authentication, task management, and image uploads.
 
 ---
 
-## 🚀 Features
+## Features
 
-* 🔐 User authentication (Sign up / Sign in)
-* 📝 Create, read, update, delete tasks
-* 🖼 Upload images for each task
-* 👤 User-specific data (each user sees their own tasks)
-* ⚡ Real-time backend powered by Supabase
+* User authentication (Sign up / Sign in)
+* Create, read, update, delete tasks
+* Upload images for each task
+* User-specific data (each user sees their own tasks)
+* Real-time backend powered by Supabase
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 * **Frontend**: React (Vite)
 * **Backend / DB**: Supabase (PostgreSQL)
@@ -23,7 +23,7 @@ Supports authentication, task management, and image uploads.
 
 ---
 
-## 📦 Installation
+## Installation
 
 ### 1. Clone the repository
 
@@ -49,7 +49,7 @@ VITE_SUPABASE_ANON_KEY=your_anon_key
 
 ---
 
-## ▶️ Running the app
+## Running the app
 
 ```bash
 npm run dev
@@ -63,7 +63,7 @@ http://localhost:5173
 
 ---
 
-## 🗄 Database Setup (Supabase)
+## Database Setup (Supabase)
 
 Create a table:
 
@@ -80,7 +80,7 @@ create table tasks (
 
 ---
 
-## 📁 Storage Setup
+## Storage Setup
 
 1. Go to Supabase Dashboard → Storage
 2. Create bucket: `task-images`
@@ -88,7 +88,7 @@ create table tasks (
 
 ---
 
-## 🔐 Row Level Security (RLS)
+## Row Level Security (RLS)
 
 Enable RLS and add policy:
 
@@ -101,7 +101,7 @@ using (auth.uid() = user_id);
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 src/
@@ -116,13 +116,13 @@ src/
 
 ---
 
-## ⚠️ Important Notes
+## Important Notes
 
 * Make sure storage bucket is public for images to display
 
 ---
 
-## 🧠 Known Limitations
+## Known Limitations
 
 * No pagination (all tasks loaded at once)
 * No edit mode toggle (always visible)
